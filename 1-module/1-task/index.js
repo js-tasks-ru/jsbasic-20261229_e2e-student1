@@ -1,13 +1,7 @@
 function factorial(n) {
-  var result = 1;
-  if (n == 0) {
-    return 1;
-  }
-  for (var i = 1; i <= n; i++) {
+  let result = 1;
+  for (let i = 2; i <= n; i++) {
     result *= i;
   }
-  console.log(result);
   return result;
 }
-
-// факториал циклом
