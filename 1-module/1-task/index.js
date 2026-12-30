@@ -1,3 +1,11 @@
 function factorial(n) {
-  // ваш код...
+  var result = 1;
+  if (n == 0) {
+    return 1;
+  }
+  for (var i = 1; i <= n; i++) {
+    result = result * i;
+  }
+  console.log(result);
+  return result;
 }
