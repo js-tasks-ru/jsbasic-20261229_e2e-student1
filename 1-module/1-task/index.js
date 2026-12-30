@@ -9,3 +9,5 @@ function factorial(n) {
   console.log(result);
   return result;
 }
+
+// факториал циклом
